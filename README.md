@@ -1,5 +1,7 @@
 # AI Research Assistant & Study Document Q&A
 
+[![GitHub Repository](https://img.shields.io/badge/GitHub-ai--research--and--study--qa-181717?logo=github)](https://github.com/Harj1411/ai-research-and-study-qa)
+
 Two practical AI applications with interactive **Gradio** interfaces, powered by **Google Gemini (`gemini-3.5-flash-lite`)** with automatic **offline extractive fallback** when no API key is configured.
 
 ---

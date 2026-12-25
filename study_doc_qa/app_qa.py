@@ -79,7 +79,7 @@ def build_ui() -> gr.Blocks:
             "# Study Document Q&A Tool\n"
             "Upload a **text-based PDF** (or use the included 6-page *Neural Networks & Deep Learning* study guide), "
             "ask a question, and inspect the retrieved passages and exact source page numbers.\n\n"
-            f"> {default_doc_note} | If evidence is insufficient, it returns: **`{NOT_FOUND_MESSAGE}`**."
+            f"> {default_doc_note} | If evidence is insufficient, it returns: **`{NOT_FOUND_MESSAGE}`** | [View on GitHub ↗](https://github.com/Harj1411/ai-research-and-study-qa)"
         )
 
         with gr.Row():

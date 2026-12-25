@@ -211,6 +211,7 @@ def build_ui() -> gr.Blocks:
               <span class="agent-pill">2. Summarizer Agent</span>
               <span class="agent-pill">3. Report Generator Agent</span>
               <span class="agent-pill">Default Engine: {detected_engine}</span>
+              <a class="agent-pill" href="https://github.com/Harj1411/ai-research-and-study-qa" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">View on GitHub ↗</a>
             </div>
             """
         )
